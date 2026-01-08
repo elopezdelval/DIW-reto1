@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros puestos</title>
+    <meta name="description" content="Descubre nuestro mercado. Encontrarás los mejores productos de proximidad y comercio justo."/>
+    <meta name="keywords" content="alhóndiga, mercado, mercado tradicional, productos frescos, comercio justo, comercio de proximnidad"/>
+
+    <link rel="icon" href="../img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header>
+        <span class="tituloMenu">Mercado la alhóndiga</span>
+        <ul>
+            <li><a href="index.html" class="textoMenu">Inicio</a></li>
+            <li><a href="puestos.html" class="textoMenu">Puestos</a></li>
+            <li><a href="contacto.html" class="textoMenu">Contacto</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <section class="presentacion">
+            <h2>Conoce a nuestros comerciantes</h2>
+            <div class="filtros">
+                <div>
+                    <select name="producto" id="producto">
+                        <option value="" disabled>Filtrar por producto</option>
+                        <option value="fruta">Fruta y Verdura</option>
+                        <option value="carne">Carne</option>
+                        <option value="pescado">Pescado</option>
+                        <option value="ropa">Textil</option>
+                    </select>
+                </div>
+                <div>
+                    <select name="horario" id="horario">
+                        <option value="" disabled>Filtrar por horario</option>
+                        <option value="Mañanas">Abierto sólo por las mañanas</option>
+                        <option value="Tardes">Abierto sólo por las tardes</option>
+                        <option value="todoElDia">Abierto todo el día</option>
+                    </select>
+                </div>
+                <button type="button" id="filtrar">Filtrar</button>
+            </div>
+        </section>
+        <section class="puestos">
+            <div class="puesto">
+                <h3>Frutería Marcos</h3>
+                <img src="../img/fruteria.png" alt="Frutería Marcos Rodríguez">
+                <span class="descripcionPuesto">Fruta de temporada de comercio justo. <br> Abrimos de 9:00h a 14:00 y de
+                    15:00 a 21:00h</span>
+            </div>
+            <div class="puesto">
+                <h3>Pescadería Mar Cantábrico</h3>
+                <img src="../img/pescaderia.png" alt="Pescadería Arancha de la Torre">
+                <span class="descripcionPuesto">Pescado de lonja, especialidad en marisco. <br>Te esperamos de 9:00h a
+                    17:00 <br></span>
+                <a href="">www.MarCantabrico.net</a>
+            </div>
+            <div class="puesto">
+                <h3>Hortalizas Fernando</h3>
+                <img src="../img/frutasyverduras.png" alt="Frutas y hortalizas Fernando">
+                <span class="descripcionPuesto">Frutas y verduras de proximidad, dando su sitio a los agricultores de
+                    aquí. <br> Abrimos de 9:00h a 14:00 y de 17:00 a 21:00h</span>
+            </div>
+            <div class="puesto">
+                <h3>Carnicería El lechón</h3>
+                <img src="../img/carniceria.png" alt="Carnicería el Lechón">
+                <span class="descripcionPuesto">La mejor carne de la provincia. Cordero lechal, ternera, caza y mucho
+                    más. <br> Abierto de 9:00h a 19:00h <br></span>
+                <a href="">www.ElLechon.com</a>
+            </div>
+            <div class="puesto">
+                <h3>Mariscos Recio</h3>
+                <img src="../img/mariscos.png" alt="Mariscos Recio">
+                <span class="descripcionPuesto">El mar al mejor precio.<br> Abrimos de 9:00h a 15:00h <br></span>
+                <a href="">www.SoyMayoristaNoLimpioPescado.es</a>
+            </div>
+            <div class="puesto">
+                <h3>Charcutería Florencio</h3>
+                <img src="../img/charcuteria.png" alt="Charcutería Florencio">
+                <span class="descripcionPuesto">Quesos e ibéricos de aquí.<br> Abrimos de 9:00h a 14:00 y de 15:00 a
+                    21:00h</span>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <span>©mercadoAlhóndiga <br>C/iglesia, 4 Villalcaizuesca de Enmedio<br>Tlf contacto: 989989989 <br></span>
+        <a href="">Aviso legal</a>&nbsp;&nbsp;
+        <a href="">Política de privacidad</a>
+    </footer>
+</body>
+
+</html>
